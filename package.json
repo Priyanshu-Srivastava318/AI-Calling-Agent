@@ -1,0 +1,16 @@
+{
+  "name": "ai-voice-agent",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+  "build:schemas": "npm run build --workspace=packages/schemas",
+  "dev:web": "npm run dev --workspace=apps/web",
+  "dev:api": "npm run start:dev --workspace=apps/api",
+  "build:web": "npm run build --workspace=apps/web",
+  "build:api": "npm run build --workspace=apps/api"
+}
+}
